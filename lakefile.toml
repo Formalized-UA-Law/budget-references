@@ -1,0 +1,6 @@
+name = "budgetReferences"
+version = "0.1.0"
+defaultTargets = ["BudgetReferences"]
+
+[[lean_lib]]
+name = "BudgetReferences"
